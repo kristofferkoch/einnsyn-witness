@@ -4640,3 +4640,45 @@ _No removals or edits detected. Only normal additions._
 - **Limits:** no change found means none in what it watched. `lastSeen` bounds disappearance to the capture cadence (daily), not below it — removed-and-restored inside one interval leaves no trace in the union
 - **hitCount:** 207195 — monotone ok (≥ max seen)
 
+
+## 2026-12-08
+
+**Target:** Datatilsynet  
+**Total hits (agency):** 207195  
+**Snapshot size:** 50  
+**id-set-hash:** `816a5e7b7df46367d1c49748b5daa96f6006cbbfc87f8ec1590cbf2f10502d29`  
+**content-hash:** `f870cf1e4a99b7435f774fbf4f8c11b1f53d029b60994294e1de3de0eb1042d9`
+
+### Diff from previous snapshot (2026-12-07)
+
+- **Added:** 5 post(s)
+- **Removed:** 5 post(s)
+- **Changed:** 0 post(s)
+
+#### Removed (⚠️ potential silent removals)
+
+- `http://data.einnsyn.no/noark4/Saksmappe--974761467--586--2026` — Sør-Fron kommune - tilsyn 2026 [2026/586]
+- `http://data.einnsyn.no/noark4/Saksmappe--974761467--832--2026` — Melding om avvik - RIDDERSAND SKOLE [2026/832]
+- `http://data.einnsyn.no/noark4/Saksmappe--974761467--6910--2025` — Eiendomsmegler 1 Østlandet AS - klage på behandling av personopplysninger - krav om innsyn [2025/6910]
+- `http://data.einnsyn.no/noark4/Saksmappe--974761467--5768--2025` — Melding om avvik - HORTEN KOMMUNE [2025/5768]
+- `http://data.einnsyn.no/noark4/Saksmappe--974761467--551--2026` — Sigdal kommune - tilsyn 2026 [2026/551]
+
+#### Added (new posts — normal)
+
+- `http://data.einnsyn.no/noark4/Saksmappe--974761467--6850--2025` — Bufdir - Forespørsel om å få tilsendt normerende produkter, kompetansehevende ressurser o.l. som omhandler kjønns- og seksualitetsmangfold [2025/6850]
+- `http://data.einnsyn.no/noark4/Saksmappe--974761467--6109--2025` — Heggedal Terrasse Boligsameie - Klage på utlevering av personopplysninger uten samtykke [2025/6109]
+- `http://data.einnsyn.no/noark4/Saksmappe--974761467--299--2026` — Melding om avvik - Oslo politidistrikt [2026/299]
+- `http://data.einnsyn.no/noark4/Saksmappe--974761467--380--2026` — Melding om avvik - SUNNDAL KOMMUNE [2026/380]
+- `http://data.einnsyn.no/noark4/Saksmappe--974761467--383--2026` — Melding om avvik - Dyve & Partnere Eiendomsmegling AS [2026/383]
+
+### Cumulative coverage (run 2026-12-08T17:22:19.383Z)
+
+- **Union:** 202 known id(s) — carried in state
+- **New this run:** 5
+- **Returned:** 0
+- **Exits from window:** 5 — 5 rotated (new posts pushed them out), 0 unclassified-exit (nothing new arrived)
+- **Suspects standing:** 0 — suspect classification SUSPENDED (window oscillation observed: a known id returned after absence, so the window is not a stable head; exits stay recorded, hitCount remains the global check)
+- **Union root:** `984c3d770ff6fd27ff896e917ba2a7c81b9786eae67c352845ad41b794cf3367` — sha256 over sorted `id|firstSeen|lastSeen` lines of the union; replaying snapshots/ must reproduce it (witness.mjs --verify-union)
+- **Limits:** no change found means none in what it watched. `lastSeen` bounds disappearance to the capture cadence (daily), not below it — removed-and-restored inside one interval leaves no trace in the union
+- **hitCount:** 207195 — monotone ok (≥ max seen)
+
