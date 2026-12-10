@@ -4709,3 +4709,30 @@ _No removals or edits detected. Only normal additions._
 - **Limits:** no change found means none in what it watched. `lastSeen` bounds disappearance to the capture cadence (daily), not below it — removed-and-restored inside one interval leaves no trace in the union
 - **hitCount:** 207195 — monotone ok (≥ max seen)
 
+
+## 2026-12-10
+
+**Target:** Datatilsynet  
+**Total hits (agency):** 207195  
+**Snapshot size:** 50  
+**id-set-hash:** `816a5e7b7df46367d1c49748b5daa96f6006cbbfc87f8ec1590cbf2f10502d29`  
+**content-hash:** `f870cf1e4a99b7435f774fbf4f8c11b1f53d029b60994294e1de3de0eb1042d9`
+
+### Diff from previous snapshot (2026-12-09)
+
+- **Added:** 0 post(s)
+- **Removed:** 0 post(s)
+- **Changed:** 0 post(s)
+
+_No removals or edits detected. Only normal additions._
+### Cumulative coverage (run 2026-12-10T21:33:31.308Z)
+
+- **Union:** 202 known id(s) — carried in state
+- **New this run:** 0
+- **Returned:** 0
+- **Exits from window:** 0 — 0 rotated (new posts pushed them out), 0 unclassified-exit (nothing new arrived)
+- **Suspects standing:** 0 — suspect classification SUSPENDED (window oscillation observed: a known id returned after absence, so the window is not a stable head; exits stay recorded, hitCount remains the global check)
+- **Union root:** `576df01e80e3f5d8a77f4a5b449e4b93462420a1408b5e62817ca0f062e596ba` — sha256 over sorted `id|firstSeen|lastSeen` lines of the union; replaying snapshots/ must reproduce it (witness.mjs --verify-union)
+- **Limits:** no change found means none in what it watched. `lastSeen` bounds disappearance to the capture cadence (daily), not below it — removed-and-restored inside one interval leaves no trace in the union
+- **hitCount:** 207195 — monotone ok (≥ max seen)
+
