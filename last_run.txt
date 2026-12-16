@@ -1,4 +1,4 @@
-ok 2026-12-16T01:41:39.701Z
+ok 2026-12-16T16:26:24.074Z
 target: Datatilsynet
 hitCount: 208038
 snapshotSize: 50
