@@ -1,8 +1,8 @@
-ok 2026-12-16T16:26:24.074Z
+ok 2026-12-17T12:00:31.007Z
 target: Datatilsynet
 hitCount: 208038
 snapshotSize: 50
 id-set-hash: 816a5e7b7df46367d1c49748b5daa96f6006cbbfc87f8ec1590cbf2f10502d29
 content-hash: f870cf1e4a99b7435f774fbf4f8c11b1f53d029b60994294e1de3de0eb1042d9
-union-root: f5c416d30c887d1e8387bad2ef04f67d42d3bb00ae13927515c963d2b0cad523
+union-root: af17f936b89145e1f3e1a75ad5e304b3348d21d22e3ce3a7a47ec9c86884560f
 diff: +0 added, -0 removed, ~0 changed
